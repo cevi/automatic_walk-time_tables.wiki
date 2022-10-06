@@ -1,5 +1,3 @@
-# Generating J+S-Walk-Time-Tables
-
 The aim of this project is to automate and speed up the process of creating a J+S walk-time table for a hike or bike
 tour. There are already some tools that provide valuable support for planning. Nevertheless, they are not suitable for
 planning a hike with larger groups, such as in a J+S-camp.
